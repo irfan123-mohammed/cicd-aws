@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MOHAMMED IRFAN — Portfolio</title>
+  <meta name="description" content="Personal portfolio — projects, skills, contact" />
+  <style>
+    /* Simple modern responsive portfolio - single file
+       - Replace placeholder text (YOUR NAME, BIO, project links) with your content
+       - To deploy: save as index.html and open in browser or push to GitHub Pages / any static host
+    */
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#94a3b8; --accent:#06b6d4; --glass: rgba(255,255,255,0.04);
+      --maxw:1100px; --radius:14px; --gap:20px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,#041025 0%, #071428 100%); color:#e6eef6; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      line-height:1.5; padding:40px 20px;
+      display:flex; justify-content:center;
+    }
+    .container{width:100%; max-width:var(--maxw);} 
+    header{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:28px}
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .brand h1{font-size:18px;margin:0}
+    nav{display:flex; gap:14px}
+    nav a{color:var(--muted); text-decoration:none; font-size:14px}
+    nav a:hover{color:#fff}
+    .hero{display:grid;grid-template-columns:1fr 360px; gap:30px; align-items:center; margin-bottom:28px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.hero-right{order:-1}}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:var(--radius); padding:22px; box-shadow: 0 6px 30px rgba(2,6,23,0.6);}
+    .eyebrow{color:var(--accent); font-weight:600; font-size:13px; margin-bottom:8px}
+    h2{margin:0 0 10px 0; font-size:28px}
+    p.lead{color:var(--muted); margin:0 0 18px 0}
+    .actions{display:flex; gap:10px}
+    .btn{padding:10px 14px; border-radius:10px; background:var(--glass); color:#fff; text-decoration:none; font-weight:600; border:1px solid rgba(255,255,255,0.03)}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#7c3aed); border:none; color:#021022}
+
+    .hero-right .profile{display:flex; flex-direction:column; align-items:center; gap:12px}
+    .avatar{width:160px;height:160px;border-radius:18px;background:linear-gradient(180deg,#123 80%, #0a2540); display:flex;align-items:center;justify-content:center;font-size:28px}
+    .stats{display:flex; gap:12px; margin-top:6px}
+    .stat{background:rgba(255,255,255,0.02); padding:8px 12px; border-radius:10px; text-align:center}
+    .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:var(--gap)}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+
+    .projects{display:flex; flex-direction:column; gap:12px}
+    .project{display:flex; gap:12px; align-items:flex-start}
+    .project .thumb{width:90px;height:60px;background:linear-gradient(135deg,#072 30%, #024); border-radius:8px; flex-shrink:0}
+    .tech{display:flex; gap:8px; flex-wrap:wrap}
+    .chip{padding:6px 8px; border-radius:999px; font-size:12px; background:rgba(255,255,255,0.03)}
+
+    section{margin-bottom:22px}
+    h3{margin:0 0 8px 0}
+    ul.skills{list-style:none;padding:0;display:flex; gap:10px; flex-wrap:wrap}
+    ul.skills li{background:rgba(255,255,255,0.03); padding:8px 10px; border-radius:10px; font-size:13px}
+
+    footer{color:var(--muted); font-size:13px; margin-top:20px; text-align:center}
+
+    /* contact form */
+    .contact-grid{display:grid; grid-template-columns:1fr 360px; gap:18px}
+    @media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+    label{font-size:13px;color:var(--muted); display:block; margin-bottom:6px}
+    input, textarea{width:100%; padding:10px 12px; border-radius:10px; border:1px solid rgba(255,255,255,0.03); background:transparent; color:inherit}
+    textarea{min-height:120px}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* small utilities */
+    .muted{color:var(--muted)}
+    .center{display:flex; align-items:center; justify-content:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div>
+          <h1>MOHAMMED IRFAN</h1>
+          <div class="muted">DevOps / Cloud</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="card">
+          <div class="eyebrow">Hi, I build things on the web</div>
+          <h2>I'm MOHAMMED IRFAN — DevOps & Cloud enthusiast</h2>
+          <p class="lead">I design and deploy production-grade web apps and infrastructure. Currently focusing on cloud support, CI/CD pipelines, and scalable deployments.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#contact">Hire me</a>
+            <a class="btn" href="#projects">See projects</a>
+            <a class="btn" href="mailto:mohammedirfan.22.le.eee@anits.edu.in">Email</a>
+          </div>
+          <div style="margin-top:16px" class="muted">Based in: Hyderabad, India • Open to remote roles</div>
+        </div>
+
+        <aside class="hero-right card">
+          <div class="profile">
+            <div class="avatar">MOHAMMED IRFAN</div>
+            <div style="text-align:center">
+              <div style="font-weight:700">MOHAMMED IRFAN</div>
+              <div class="muted">Cloud Support | DevOps | Scripting</div>
+            </div>
+            <div class="stats">
+              <div class="stat"><div style="font-weight:700">3</div><div class="small muted">Projects</div></div>
+              <div class="stat"><div style="font-weight:700">2</div><div class="small muted">Certs</div></div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="card">
+          <h3>About me</h3>
+          <p class="muted">I'm an electrical engineer turned cloud enthusiast. I enjoy automating infrastructure, writing bash/python scripts, and building CI/CD pipelines. I love learning and sharing knowledge through projects and tutorials.</p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h3 style="margin-bottom:10px">Projects</h3>
+        <div class="projects">
+          <div class="card project">
+            <div style="flex:1">
+              <div style="display:flex; justify-content:space-between; align-items:center">
+                <div>
+                  <div style="font-weight:700">static web site hosting in using amazon s3,cloudfront,route53,Acm</div>
+                </div>
+                <div class="tech">
+                  <div class="chip">Fullstack</div>
+                </div>
+              </div>
+              <p class="muted">A simple my-portfolio app using amazon services as hosting.</p>
+              <div style="margin-top:8px"><a class="btn" href="#">View repo</a></div>
+            </div>
+          </div>
+
+          <div class="card project">
+            <div style="flex:1">
+              <div style="display:flex; justify-content:space-between; align-items:center">
+                <div>
+                  <div style="font-weight:700">Three-tier CI/CD Demo</div>
+                  <div class="muted small">AWS</div>
+                </div>
+                <div class="tech">
+                  <div class="chip">DevOps</div>
+                  <div class="chip">Infra as Code</div>
+                </div>
+              </div>
+              <p class="muted">Applied mmy ci/cd devops knowledge using aws ci/cd services</p>
+              <div style="margin-top:8px"><a class="btn" href="#">View repo</a></div>
+            </div>
+          </div>
+
+          <div class="card project">
+            <div style="flex:1">
+              <div style="display:flex; justify-content:space-between; align-items:center">
+                <div>
+                  <div style="font-weight:700">3-tier web app hosting</div>
+                </div>
+                <div class="tech">
+                  <div class="chip">Fullstack</div>
+                </div>
+              </div>
+              <p class="muted">Deployed a full 3 tier web app using aws services</p>
+              <div style="margin-top:8px"><a class="btn" href="#">View repo</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="card">
+          <h3>Skills</h3>
+          <ul class="skills">
+            <li>AWS (EC2, S3, IAM)</li>
+            <li>Linux & Bash</li>
+            <li>Docker & Kubernetes</li>
+            <li>Git & GitHub Actions</li>
+            <li>Node.js / Express</li>
+            <li>Terraform / Ansible</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h3>Contact</h3>
+        <div class="contact-grid">
+          <div class="card">
+            <form id="contactForm" onsubmit="return handleSubmit(event)">
+              <label for="name">Your name</label>
+              <input id="name" name="name" placeholder="Full name" required />
+              <label for="email" style="margin-top:10px">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              <label for="message" style="margin-top:10px">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project" required></textarea>
+              <div style="margin-top:12px; display:flex; gap:10px">
+                <button type="submit" class="btn btn-primary">Send message</button>
+                <a class="btn" href="mailto:youremail@example.com">Email directly</a>
+              </div>
+              <div id="status" class="muted" style="margin-top:10px"></div>
+            </form>
+          </div>
+
+          <aside class="card">
+            <h4>Get in touch</h4>
+            <div class="muted">Email: youremail@example.com</div>
+            <div class="muted">Location: Hyderabad, India</div>
+            <div style="margin-top:10px">
+              <div class="small muted">Quick links</div>
+              <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap">
+                <a class="btn" href="#">Resume</a>
+                <a class="btn" href="#">LinkedIn</a>
+                <a class="btn" href="#">GitHub</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="muted">© {YEAR} YOUR NAME — Built with HTML & CSS • Replace placeholders with your content</div>
+    </footer>
+  </div>
+
+  <script>
+    // small helper JS for interactivity
+    document.querySelector('footer div').textContent = `© ${new Date().getFullYear()} YOUR NAME — Built with HTML & CSS`;
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const s = document.getElementById('status');
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email || !message){ s.textContent = 'Please fill all fields.'; return false }
+
+      // This is a static demo: open user's email client with prefilled content.
+      const subject = encodeURIComponent(`Portfolio contact from ${name}`);
+      const body = encodeURIComponent(`${message}\n\n--\n${name}\n${email}`);
+      window.location.href = `mailto:mohammedirfan.22.le.eee@anits.edu.in?subject=${subject}&body=${body}`;
+      s.textContent = 'Opening your email client...';
+      return false;
+    }
+  </script>
+</body>
+</html>
